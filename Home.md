@@ -25,5 +25,7 @@ Here is the link to the same test case in EDA playground:
 
 [Dynamic cast when source expression is null](https://www.edaplayground.com/x/6NeB)
 
+And here is the same question asked (... and never answered - sigh!) on [Stack Overflow](https://stackoverflow.com/questions/49832620/dynamic-cast-when-source-expression-evaluates-to-null)
+
 I wonder which simulator is correctly interpreting the LRM when the source expression evaluates to null in every possible "flavor".
 
