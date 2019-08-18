@@ -7,7 +7,7 @@ I noticed that different simulators (or even different versions of the same simu
 
     ... When $cast is applied to class handles, it succeeds in only three cases:
 
-    1. The source expression and the destination type are assignment compatible, that is, the destination is the sametype or a superclass of the source expression.
+    1) The source expression and the destination type are assignment compatible, that is, the destination is the same type or a superclass of the source expression.
 
     2) The type of the source expression is cast compatible with the destination type, that is, either:
 
@@ -19,3 +19,9 @@ I noticed that different simulators (or even different versions of the same simu
     3) The source expression is the literal constant null.
 
     In all other situations $cast shall fail, particularly when the source and destination types are not cast compatible, even if the source expression evaluates to null. ...
+
+Here is the link to the same test case in EDA playground:
+[Dynamic cast when source expression is null](https://www.edaplayground.com/x/6NeB)
+
+I wonder which simulator is correctly interpreting the LRM when the source expression evaluates to null in every possible "flavor".
+
