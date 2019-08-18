@@ -6,7 +6,7 @@ I noticed that different simulators (or even different versions of the same simu
     ... When $cast is applied to class handles, it succeeds in only three cases:
 
     1) The source expression and the destination type are assignment compatible, that is, the destination is the same
-    type or a superclass of the source expression.
+       type or a superclass of the source expression.
 
     2) The type of the source expression is cast compatible with the destination type, that is, either:
 
